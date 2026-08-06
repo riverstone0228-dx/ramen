@@ -1,0 +1,8 @@
+# 作業中・バックアップ画像（レポートでは未使用）
+product_images/*_test.png
+product_images/*_old.png
+product_images/*_2.png
+.DS_Store
+__pycache__/
+.env
+*.pyc

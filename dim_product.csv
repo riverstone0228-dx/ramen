@@ -1,0 +1,14 @@
+﻿品番,商品名,商品カテゴリー,原価,商品写真URL
+R01,特製醤油ラーメン,ラーメン,280,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/R01.png
+R02,濃厚豚骨ラーメン,ラーメン,320,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/R02.png
+R03,鶏清湯ラーメン,ラーメン,300,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/R03.png
+R04,辛味噌ラーメン,ラーメン,310,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/R04.png
+R05,つけ麺（特盛）,ラーメン,360,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/R05.png
+T01,味玉,トッピング,40,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/T01.png
+T02,チャーシュー,トッピング,90,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/T02.png
+T03,海苔増し,トッピング,25,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/T03.png
+T04,メンマ,トッピング,35,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/T04.png
+S01,半チャーハン,サイド,120,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/S01.png
+S02,餃子（5個）,サイド,140,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/S02.png
+S03,枝豆,サイド,60,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/S03.png
+S04,瓶ビール,サイド,180,https://raw.githubusercontent.com/riverstone0228-dx/ramen/main/product_images/S04.png
